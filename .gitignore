@@ -1,0 +1,25 @@
+# --- local only: junk, downloads, scratch, other people's repos ---
+_ignored/
+ORGANIZE_LOG.md
+context/
+
+# --- organizers' lecture material and raw data (not mine to republish) ---
+**/course/
+**/data/
+*.csv.gz
+
+# --- secrets: never commit ---
+*.pem
+*.key
+.env
+.ssh/
+*AutoHPC_Account*
+
+# --- nested repo (has its own .git): link it in the README instead ---
+week-4-cuda-gpu-dev/my-work/akt26_gpu_dev/
+
+# --- python / jupyter / OS noise ---
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
